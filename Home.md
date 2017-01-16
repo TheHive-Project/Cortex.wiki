@@ -1,0 +1,13 @@
+Welcome to Cortex wiki!
+
+## Pre-requisites
+
+Cortex uses Java VM. We recommend using a virtual machine with 8vCPU, 8 GB of RAM and 10 GB of disk. You can also use a physical machine with similar specifications.
+
+## Installation Guides
+
+### Using binaries
+Please follow the steps outlined in the [Installation guide](Installation-guide) for Ubuntu 16.04 LTS.
+
+### Building from sources
+If you'd rather build TheHive from the sources, a [step-by-step guide](Build-guide) is available.
