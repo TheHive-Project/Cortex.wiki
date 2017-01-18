@@ -24,20 +24,20 @@ Then you must install dependencies of each analyzers
 ### DNSDB
 
 ```
-sudo pip install datetime codecs simplejson
+sudo pip install datetime simplejson
 ```
 ### Domaintools
 
 ### File_Info
 
-install pehashng : 
-
-https://github.com/AnyMaster/pehashng
-
-
+install pehashng: 
+```
+git clone https://github.com/AnyMaster/pehashng
+cd pehashng
+sudo python setup.py install
+```
+and other dependencies:
 ```
 sudo apt-get install ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl
 sudo -E pip install python-magic pefile2 hashlib pydeep pyexifinfo oletools olefile
 ```
-
-Cortex comes without analyzers. 
