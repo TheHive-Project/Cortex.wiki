@@ -41,3 +41,9 @@ and other dependencies:
 sudo apt-get install ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl
 sudo -E pip install python-magic pefile2 hashlib pydeep pyexifinfo oletools olefile
 ```
+
+### PhishingInitiativeLookup
+
+```
+sudo pip install pyeupi
+```
