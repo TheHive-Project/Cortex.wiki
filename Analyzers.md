@@ -1,7 +1,7 @@
 # Cortex analyzers
 Analyzers are not included in the Cortex core project. They are in a dedicated GitHub repository [Cortex-Analyzers](https://github.com/CERT-BDF/Cortex-Analyzers). Currently, analyzers are autonomous application, hosted in Cortex server. This will change in future (see our [road map]()).
 
-## Analyzers installation
+## Quick guide
 Provided analyzers are written in Python. They don't require any build phase but their dependencies must be installed.
 
 First, clone the repository to get up-to-dated analyzers:
@@ -10,7 +10,24 @@ cd /opt/cortex
 git clone https://github.com/CERT-BDF/Cortex-Analyzers
 ```
 
-## Dependencies of Cortex
+Then install dependencies
+```
+apt-get install python-pip python2.7-dev ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl
+sudo pip install cortexutils datetime simplejson python-magic pefile2 hashlib pydeep pyexifinfo oletools olefile pyeupi
+```
+
+## Long guide
+
+### Analyzers installation
+Provided analyzers are written in Python. They don't require any build phase but their dependencies must be installed.
+
+First, clone the repository to get up-to-dated analyzers:
+```
+cd /opt/cortex
+git clone https://github.com/CERT-BDF/Cortex-Analyzers
+```
+
+### Dependencies of Cortex
 First ensure python-pip and its dependencies are installed 
 ```
 apt-get install python-pip python2.7-dev
@@ -21,14 +38,14 @@ sudo pip install cortexutils
 ```
 Then you must install dependencies of each analyzers
 
-### DNSDB
+#### DNSDB
 
 ```
 sudo pip install datetime simplejson
 ```
-### Domaintools
+#### Domaintools
 
-### File_Info
+#### File_Info
 
 install pehashng: 
 ```
@@ -39,10 +56,10 @@ sudo python setup.py install
 and other dependencies:
 ```
 sudo apt-get install ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl
-sudo -E pip install python-magic pefile2 hashlib pydeep pyexifinfo oletools olefile
+sudo pip install python-magic pefile2 hashlib pydeep pyexifinfo oletools olefile
 ```
 
-### PhishingInitiativeLookup
+#### PhishingInitiativeLookup
 
 ```
 sudo pip install pyeupi
