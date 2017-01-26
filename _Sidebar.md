@@ -1,5 +1,3 @@
-**[Home](home)**
-
-**[Installation guide](Installation-guide)**
-
-**[Analyzers](Analyzers)**
+**[Home](home)**  
+**[Installation guide](Installation-guide)**  
+**[Analyzers](Analyzers)**  
