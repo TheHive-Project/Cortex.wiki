@@ -1,5 +1,5 @@
 # Cortex analyzers
-Analyzers are not included in the Cortex core project. They are in a dedicated GitHub repository [Cortex-Analyzers](https://github.com/CERT-BDF/Cortex-Analyzers). Currently, analyzers are autonomous application, hosted in Cortex server. This will change in future (see our [road map]()).
+Analyzers are included in the Cortex binary package but they are in a dedicated GitHub repository [Cortex-Analyzers](https://github.com/CERT-BDF/Cortex-Analyzers). Currently, analyzers are autonomous application, hosted in Cortex server. This will change in future (see our [road map]()).
 
 ## Quick guide
 Provided analyzers are written in Python. They don't require any build phase but their dependencies must be installed.
