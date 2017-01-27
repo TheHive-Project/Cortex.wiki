@@ -1,4 +1,8 @@
-Welcome to Cortex wiki!
+TheHive is a Scalable, Open Source and Free Incident Response Platform https://thehive-project.org/
+
+It comes 
+
+
 
 ## Pre-requisites
 
