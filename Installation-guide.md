@@ -47,10 +47,13 @@ ln -s cortex-x.x.x cortex
 ```
 
 ### 4.2. Configuration
-The configuration has two parts: configuration of Cortex back-end and analyzers. The latter is covered in the [analyzers](analyzers.md) section
+
+Cortex back-end and analyzers can find their configuration in the same file.
 
 The only required parameter in order to start Cortex is the key of the server (`play.crypto.secret`). This key is used to authenticate cookies that contain data, and not only a session id. If Cortex runs in cluster mode, all instance must share the same key.
+
 You should generate a random key using the following command line:
+
 ```
 sudo mkdir /etc/cortex
 (cat << _EOF_
@@ -65,6 +68,8 @@ sudo chgrp cortex /etc/cortex/application.conf
 sudo chmod 640 /etc/cortex/application.conf
 ```
 
+Please, note that this secret key is mandatory to start Cortex application. With this configuration, you will only be able to run analyzers that do not require any configuration parameter, an API key for instance. To configure other analyzers, refer to [analyzers](analyzers.md).
+
 ### 4.3. First start
 
 Change your current directory to Cortex installation directory (`/opt` in this guide), then execute:
@@ -75,7 +80,7 @@ bin/cortex -Dconfig.file=/etc/cortex/application.conf
 
 It is recommended to use a dedicated non-privilege user to start Cortex. If so, make sure that your user can create log file in `/opt/cortex/logs`
 
-This command starts an HTTP service on port 9000/tcp. You can change the port by adding "http.port=8080" in the configuration file or add the "-Dhttp.port=8080" parameter to the command line. If you run Cortex using a non-privileged user, you can't bind a port under 1024.
+This command starts an HTTP service on port 9000/tcp. You can change the port by adding `http.port=8080` in the configuration file or add the `-Dhttp.port=8080` parameter to the command line. If you run Cortex using a non-privileged user, you can't bind a port under 1024.
 
 If you'd rather start the application as a service, do the following:
 ```
@@ -89,7 +94,7 @@ sudo service cortex start
 
 Please note that the service may take some time to start.
 
-Then open your browser and connect to http://YOUR_SERVER_ADDRESS:9000/
+Cortex comes with a simplistic frontend. Open your browser and connect to `http://YOUR_SERVER_ADDRESS:9000/`
 
 ## 5. Update
 
