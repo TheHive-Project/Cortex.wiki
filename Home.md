@@ -1,11 +1,6 @@
-TheHive is a Scalable, Open Source and Free Incident Response Platform https://thehive-project.org/
+Cortex is an analysis engine.
 
-It comes 
-
-
-
-## Pre-requisites
-
+## Hardware pre-requisites
 Cortex uses Java VM. We recommend using a virtual machine with 8vCPU, 8 GB of RAM and 10 GB of disk. You can also use a physical machine with similar specifications.
 
 ## Installation Guides
