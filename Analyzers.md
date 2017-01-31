@@ -44,14 +44,16 @@ Analyzers configuration is stored in Cortex configuration file (application.conf
  - the analyzer configuration defined in JSON description file, under `config` key.
 
 Here is the complete configuration you should provide to make all analyzers work:
+
+
 ```
 analyzer {
-  path = "path/to/analyzers"
+  path = "path/to/Cortex-Analyzers/analyzers"
   config {
     global {
       proxy {
-        http="http://127.0.0.1:3128",
-        https="http://127.0.0.1:3128"
+        http="http://PROXY_ADDRESS:PORT",
+        https="http://PROXY_ADDRESS:PORT"
       }
     }
     DNSDB {
