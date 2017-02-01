@@ -101,7 +101,7 @@ Cortex comes with a simplistic frontend. Open your browser and connect to `http:
 
 ### 4.4. Plug analysers
 
-Now that Cortex starts successfully, downloads `Cortex-Analyzers` and edit the configuration file and set the path to `Cortex-Analyzers/analyzers`. Follow details available in the [Analyzers ] page.
+Now that Cortex starts successfully, downloads `Cortex-Analyzers` and edit the configuration file and set the path to `Cortex-Analyzers/analyzers`. Follow details available in the [Analyzers](Analyzers) page.
 
 ## 5. Update
 
