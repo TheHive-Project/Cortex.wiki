@@ -4,8 +4,6 @@
 
 **[Analyzers](Analyzers)**
 
-**[Roadmap](Roadmap)**
-
 ***
 
 **[Build guide](Build-Guide)**
