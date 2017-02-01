@@ -13,7 +13,7 @@ Provided analyzers are written in Python. They don't require any build phase but
 First install system package dependencies, required by some of them:
 
 ```
-apt-get install python-pip python2.7-dev ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl
+apt-get install python-pip python2.7-dev ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl libmagic1 build-essential
 ```
 
 Each analyzer comes with its `requirements.txt` file (pip compatible). You can install all requirements with the following commands:
