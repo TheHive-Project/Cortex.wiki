@@ -1,1 +1,0 @@
-rétention des jobs
