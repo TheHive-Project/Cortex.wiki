@@ -26,11 +26,13 @@ sudo pip install $(cat */requirements.txt | sort -u)
 ## From repository
 
 If you want to get up-to-date analyzers, you can clone the GitHub repository:
+
 ```
 git clone https://github.com/CERT-BDF/Cortex-Analyzers
 ```
 
 Don't forget to configure analyzers directory in Cortex configuration:
+
 ```
 analyzer {
   path = "path/to/analyzers"
