@@ -67,7 +67,7 @@ _EOF_
 
 ```
 
-Please, note that this secret key is mandatory to start Cortex application. With this configuration, you will only be able to run analyzers that do not require any configuration parameter, an API key for instance. To configure other analyzers, refer to [analyzers](analyzers.md).
+Please, note that this secret key is mandatory to start Cortex application. With this configuration, you will only be able to run analyzers that do not require any configuration parameter, an API key for instance. To configure other analyzers, refer to [analyzers](analyzers).
 
 **Warning**: By default, Cortex run an HTTP service on port `9000/tcp`. You can change the port by adding `http.port=8080` in the configuration file or add the `-Dhttp.port=8080` parameter to the command line below. If you run Cortex using a non-privileged user, you can't bind a port under 1024. If you run TheHive on the same system beware to use two different TCP ports.
 
