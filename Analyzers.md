@@ -1,22 +1,15 @@
 # Cortex analyzers
 
-Analyzers are autonomous application managed and run by Cortex core engine.
-
-Analyzers sit in this dedicated GitHub repository : [Cortex-Analyzers](https://github.com/CERT-BDF/Cortex-Analyzers)
-
-Analyzers are included in the Cortex binary package but you have to get them from this repository if you decided to build Cortex from sources.
+Analyzers are autonomous applications managed by and run through the Cortex core engine. Analyzers have their [own dedicated GitHub repository](https://github.com/CERT-BDF/Cortex-Analyzers). They are included in the Cortex binary package but you have to get them from the repository if you decide to build Cortex from sources or if you need to update them.
 
 ## Pre-requisites
-
-Provided analyzers are written in Python. They don't require any build phase but their dependencies have to be installed.
-
-First install system package dependencies, required by some of them:
+Currently, all provided analyzers are written in Python. They don't require any build phase but their dependencies have to be installed. Before proceeding, you'll need to install the system package dependencies that are required by some of them:
 
 ```
 apt-get install python-pip python2.7-dev ssdeep libfuzzy-dev libfuzzy2 libimage-exiftool-perl libmagic1 build-essential
 ```
 
-Each analyzer comes with its `requirements.txt` file (pip compatible). You can install all requirements with the following commands:
+Each analyzer comes with its own, pip compatible `requirements.txt` file. You can install all requirements with the following commands:
 
 ```
 cd analyzers
@@ -24,14 +17,13 @@ sudo pip install $(cat */requirements.txt | sort -u)
 ```
 
 ## From repository
-
 If you want to get up-to-date analyzers, you can clone the GitHub repository:
 
 ```
 git clone https://github.com/CERT-BDF/Cortex-Analyzers
 ```
 
-Don't forget to configure analyzers directory in Cortex configuration:
+Next, you'll need to tell Cortex where to find the analyzers. Currently, all the analyzers must be in the same directory. Add the following to the Cortex configuration file (`application.conf`):
 
 ```
 analyzer {
