@@ -4,6 +4,8 @@
 
 **[Analyzers](Analyzers)**
 
+**[FAQ](FAQ)**
+
 ***
 
 **[Build guide](Build-Guide)**
