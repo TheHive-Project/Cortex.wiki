@@ -22,9 +22,9 @@ No configuration is required. If it looks like the analyzer is not working, plea
 The current version of Cortex does not offer that possibility. If you'd like to have it, please [request it](https://github.com/CERT-BDF/Cortex-analyzers/issues/new).
 
 # Authentication
-- [Does Cortex support authentication?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/_edit#does-cortex-support-authentication)
-- [How can I make sure that only authorized users get access to Cortex?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/_edit#how-can-i-make-sure-that-only-authorized-users-get-access-to-cortex)
-- [How can I make sure that only authorized services get access to the Cortex API?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/_edit#how-can-i-make-sure-that-only-authorized-services-get-access-to-cortex-api)
+- [Does Cortex support authentication?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/does-cortex-support-authentication)
+- [How can I make sure that only authorized users get access to Cortex?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/how-can-i-make-sure-that-only-authorized-users-get-access-to-cortex)
+- [How can I make sure that only authorized services get access to the Cortex API?](https://github.com/CERT-BDF/Cortex/wiki/FAQ/how-can-i-make-sure-that-only-authorized-services-get-access-to-cortex-api)
 
 ### Does Cortex support authentication?
 No. Cortex 1 does not support authentication. Cortex 2, slated for September 2017, [will support local, LDAP and AD authentication](https://github.com/CERT-BDF/Cortex/issues/7).
