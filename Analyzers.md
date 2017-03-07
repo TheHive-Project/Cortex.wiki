@@ -73,6 +73,10 @@ analyzer {
     PhishingInitiative {
       key="..."
     }
+    PassiveTotal {
+      api_key="..."
+      username="..."
+    }
   }
 }
 ```
