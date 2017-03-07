@@ -74,7 +74,7 @@ analyzer {
       key="..."
     }
     PassiveTotal {
-      api_key="..."
+      key="..."
       username="..."
     }
   }
