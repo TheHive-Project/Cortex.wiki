@@ -1,4 +1,3 @@
-# Delete a job
 This API alows deleting an existing job, identified by its ID
 
 **URL** 
