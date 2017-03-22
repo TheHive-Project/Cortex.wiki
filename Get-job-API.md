@@ -1,4 +1,3 @@
-# Get job details
 This API returns the details of a given job, identified by its ID.
 It doesn't include the job's report, which can be fetched using the [following API](Get-job-report-API).
 

@@ -1,4 +1,3 @@
-# List analyzers
 This API returns the list of all the analyzers enabled within Cortex. 
 
 **URL** 

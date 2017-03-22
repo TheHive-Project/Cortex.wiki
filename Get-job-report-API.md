@@ -1,4 +1,3 @@
-# Get job report
 This API returns the details and report of a given job, identified by its ID
 
 **URL** 

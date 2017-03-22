@@ -1,4 +1,3 @@
-# List analyzers by datatype
 This API returns the list of all the analyzers available for a given datatype. 
 
 **URL** 

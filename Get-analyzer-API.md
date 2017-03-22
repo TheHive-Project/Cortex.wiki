@@ -1,4 +1,3 @@
-# Get analyzer details
 This API returns the details of a given analyzer, identified by its ID
 
 **URL** 

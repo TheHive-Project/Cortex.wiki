@@ -1,4 +1,3 @@
-# List jobs
 This API returns a list of analysis jobs.
 
 **URL** 
