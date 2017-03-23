@@ -7,14 +7,14 @@ GET /api/analyzer
 
 **Output**
 
-Returns a JSON array representing a list of analyzers. Each analyzer includes the following attributes
+Returns a JSON array representing a list of analyzers. Each entry includes the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
 | id  | String  | The analyzer's identifier  |
 | name  | String| The analyzer's name  |
 | version  | String  | The analyzer's version  |
-| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can analyze  |
+| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can act upon  |
 
 *Example*
 
