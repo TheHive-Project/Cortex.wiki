@@ -1,15 +1,15 @@
-This API alows deleting an existing job, identified by its ID
+This API call lets you delete an existing job, identified by its ID.
 
 **URL** 
 ```
 DELETE /api/job/<JOB_ID>
 ```
 
-`JOB_ID` should be a valid job `id`.
+`JOB_ID` must be a valid job `id`.
 
 **Output**
 
-This API doesn't have any output
+This API call doesn't produce any output.
 
 **Response codes**
 
@@ -17,7 +17,7 @@ This API doesn't have any output
 | ------------ | ------------- |
 | 200  | The deletion has been made successfully |
 | 404  | **TBD**: The job is unknown |
-| 500  | An expected error occured |
+| 500  | An expected error occurred |
 
 **How to use it**
 
