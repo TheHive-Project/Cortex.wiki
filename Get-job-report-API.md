@@ -1,27 +1,27 @@
-This API returns the details and report of a given job, identified by its ID
+This API call returns the details and report of a given job, identified by its ID.
 
 **URL** 
 ```
 GET /api/job/<JOB_ID>/report
 ```
 
-`JOB_ID` should be a valid job `id`.
+`JOB_ID` must be a valid job `id`.
 
 **Output**
 
-Returns a JSON object representing a job, with the following attributes
+Returns a JSON object representing a job, with the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
-| id  | String  | The job id |
+| id  | String  | The job's id |
 | analyzerId  | String| The analyzer's id |
-| status  | String  | The job's status. one of `Success`, `InProgress`, `Failure` |
-| date  | Number  | A timestamp, the job's start date |
+| status  | String  | The job's status: `Success`, `InProgress` or `Failure` |
+| date  | Number  | A timestamp which represent the job's start date |
 | artifact  | Object  | The observable details |
 | report  | `<Report>` Object  | The job report |
 
 
-The `<Report>` could be any JSON object, but Cortex uses some convensions. The structure of the `<Report>` object as defined by Cortex is described below:
+The `<Report>` could be any JSON object, but Cortex uses some conventions. The structure of the `<Report>` object as defined by Cortex is described below:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
@@ -32,7 +32,7 @@ The `<Report>` could be any JSON object, but Cortex uses some convensions. The s
 | full | Object  | A custom JSON object with any content (based on the analyzer). Represents the full analysis report |
 
 
-The `<Artifact>` is an object representing an observable and having two attributes:
+The `<Artifact>` is an object representing an observable and has two attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
