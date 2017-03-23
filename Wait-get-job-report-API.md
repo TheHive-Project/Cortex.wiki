@@ -4,10 +4,17 @@ Instead of returning the details of an in-progress job, it will wait until it fi
 
 **URL** 
 ```
-GET /api/job/<JOB_ID>/waitreport
+GET /api/job/<JOB_ID>/waitreport?atMost=<DURATION>
 ```
 
 `JOB_ID` must be a valid job `id`.
+`DURATION` should be a valid duration, default to infinite. The duration format is a string composed by a number and a unit (based on [Scala durations](http://www.scala-lang.org/api/2.9.3/scala/concurrent/duration/Duration.html)), for example:
+- 10seconds
+- 1minute
+- 10minutes
+- 2hours
+
+If `atMost`query parameter is not specified, it default to *Infinite*
 
 **Output**
 
