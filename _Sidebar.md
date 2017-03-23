@@ -22,4 +22,4 @@
 - [Get a job definition](Get-job)
 - [Delete a job](Delete-job)
 - [Get a job report](Get-job-report)
-- [Wait and get a job report](Wait-get-job-report)
+- [Wait and get a job report](Wait-and-get-job-report)

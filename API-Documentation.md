@@ -14,4 +14,4 @@ The current Cortex version doesn't require authentication and all API call resul
 - [Get a job definition](Get-job)
 - [Delete a job](Delete-job)
 - [Get a job report](Get-job-report)
-- [Wait and get a job report](Wait-get-job-report)
+- [Wait and get a job report](Wait-and-get-job-report)
