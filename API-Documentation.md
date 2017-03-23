@@ -1,8 +1,8 @@
 # Getting Started
-This document aims to describe the REST APIs exposed by Cortex.
+This document aims to describe the REST API exposed by Cortex.
 
 ## Overview
-In the current Cortex version, the REST APIs don't require authentifcation, and output results in JSON format.
+The current Cortex version doesn't require authentication and the results are provided in JSON format.
 
 ## Available APIs
 - [List analyzers](List-analyzers-API)
