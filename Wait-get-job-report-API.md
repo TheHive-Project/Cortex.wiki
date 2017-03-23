@@ -1,17 +1,17 @@
-This API is almost the same as [Get Job Report API](Get-job-report-API) but introduces an async behavior. It means that this API can wait an amount of time until the job completes. It also support a timeout parameter.
+This API call is almost the same as [Get Job Report API](Get-job-report-API) but introduces an asynchronous behavior. It means that this API can wait for a given amount of time until the job completes. It also supports a timeout parameter.
 
-Instead of returning the details of an in progress job, it will wait until it finishes and the returns the report.
+Instead of returning the details of an in-progress job, it will wait until it finishes then returns the report, provided it doesn't timeout.
 
 **URL** 
 ```
 GET /api/job/<JOB_ID>/waitreport
 ```
 
-`JOB_ID` should be a valid job `id`.
+`JOB_ID` must be a valid job `id`.
 
 **Output**
 
-Same output as [Get Job Report API](Get-job-report-API)
+Same output as [Get Job Report API](Get-job-report-API).
 
 **How to use it**
 
