@@ -7,7 +7,7 @@ GET /api/analyzer
 
 **Output**
 
-Returns a JSON array representing a list of analyzers. Each entry includes the following attributes:
+Returns a JSON array representing a list of all the enabled analyzers. Each entry includes the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
