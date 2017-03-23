@@ -6,12 +6,12 @@ The current Cortex version doesn't require authentication and all API call resul
 
 ## Available API Calls
 
-- [List analyzers](API-List-analyzers)
-- [Get an analyzer's definition](API-Get-analyzer)
-- [List analyzers for a given datatype](API-Get-analyzer-by-type)
-- [Run an analyzer](API-Run-analyzer)
-- [List jobs](API-List-jobs)
-- [Get a job definition](API-Get-job)
-- [Delete a job](API-Delete-job)
-- [Get a job report](API-Get-job-report)
-- [Wait and get a job report](API-Wait-get-job-report)
+- [List analyzers](List-analyzers)
+- [Get an analyzer's definition](Get-analyzer)
+- [List analyzers for a given datatype](Get-analyzer-by-type)
+- [Run an analyzer](Run-analyzer)
+- [List jobs](List-jobs)
+- [Get a job definition](Get-job)
+- [Delete a job](Delete-job)
+- [Get a job report](Get-job-report)
+- [Wait and get a job report](Wait-get-job-report)
