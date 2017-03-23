@@ -1,22 +1,22 @@
-This API returns the details of a given analyzer, identified by its ID
+This API returns the details of a given analyzer when you supply its ID. If you don't know the ID of the analyzer, you can get a list of all the available analyzers and the corresponding IDs by referring to the [List analyzers](List-analyzers-API) page.
 
 **URL** 
 ```
 GET /api/analyzer/<ANALYZER_ID>
 ```
 
-`ANALYZER_ID` should be a valid anayzer `id`.
+`ANALYZER_ID` should be a valid analyzer `id`.
 
 **Output**
 
-Returns a JSON object representing an analyzer, with the following attributes
+Returns a JSON object representing an analyzer, with the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
 | id  | String  | The analyzer's identifier  |
 | name  | String| The analyzer's name  |
 | version  | String  | The analyzer's version  |
-| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can analyze  |
+| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can act upon  |
 
 *Example*
 
