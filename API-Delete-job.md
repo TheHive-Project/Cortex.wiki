@@ -1,6 +1,6 @@
 This API call lets you delete an existing job, identified by its ID.
 
-**URL** 
+**URL**
 ```
 DELETE /api/job/<JOB_ID>
 ```
