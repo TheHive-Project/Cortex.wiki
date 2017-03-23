@@ -10,3 +10,6 @@ Please follow the steps outlined in the [Installation guide](Installation-guide)
 
 ### Building from sources
 If you'd rather build TheHive from the sources, a [step-by-step guide](Build-guide) is available.
+
+### Deploy using [Ansible](https://www.ansible.com/)
+If you want to deploy TheHive using [Ansible](https://www.ansible.com/), you can refer to the [following repository](https://github.com/drewstinnett/ansible-cortex) contributed by [@drewstinnett](https://github.com/drewstinnett)
