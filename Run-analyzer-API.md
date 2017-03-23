@@ -1,20 +1,19 @@
-This API allows running analyzers on one observable at a time. Two types of observables can be analyzed:
-- Value observables: Generaly string values, like IPs, domains, hashes etc...
-- File observables (requires submitting the file)
+The API calls described below will let you run analyzers on one observable at a time. Two types of observables can be analyzed:
+- Value-based: generally string values such as IP addresses, domains, hashes and so on.
+- File-based: the file that you'd like to analyze must be submitted.
 
-
-## Analyze value observables
+## Analyze Value-based Observables
 
 **URL** 
 ```
 POST /api/analyzer/<ANALYZER_ID>/run
 ```
 
-`ANALYZER_ID` should be a valid anayzer `id`.
+`ANALYZER_ID` must be a valid analyzer `id`.
 
 **Input**
 
-This API requires a JSON POST body describing an observable and has the following attributes:
+This API call requires a JSON POST body describing an observable and the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
@@ -41,18 +40,18 @@ curl -XPOST -H 'Content-Type: application/json' http://<CORTEX_SERVER>:<CORTEX_P
 }'
 ```
 
-This returns the details of the created analysis job
+This returns the details of the created analysis job.
 
 **Output**
 
-Returns a JSON object representing the started analysis job.
+Returns a JSON object representing the started analysis job:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
-| id  | String  | The job id |
-| analyzerId  | String| The analyzer's id |
-| status  | String  | The job's status. one of `Success`, `InProgress`, `Failure` |
-| date  | Number  | A timestamp, the job's start date |
+| id  | String  | The job's ID |
+| analyzerId  | String| The analyzer's ID |
+| status  | String  | The job's status: `Success`, `InProgress` or `Failure` |
+| date  | Number  | A timestamp which represents the job's start date |
 | artifact  | Object  | The observable details |
 
 *Example*
@@ -73,21 +72,21 @@ Returns a JSON object representing the started analysis job.
 }
 ```
 
-## Analyze file observables
+## Analyze File-based observables
 
 **URL** 
 ```
 POST /api/analyzer/<ANALYZER_ID>/run
 ```
 
-`ANALYZER_ID` should be a valid anayzer `id`.
+`ANALYZER_ID` must be a valid analyzer `id`.
 
 **Input**
 
-This API requires submitting the file to be analyzed by sending a request with a multipart format:
+This API call requires submitting the file to be analyzed by sending a request as a multipart format:
 
-- The first part, must be named `data` and must contain the file.
-- The second part, must be named `_json` and must specify the observable details, in JSON format, as described below:
+- The first part must be named `data` and must contain the file.
+- The second part must be named `_json` and must specify the observable details in JSON format, as described below:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
@@ -105,7 +104,7 @@ curl -XPOST http://<CORTEX_SERVER>:<CORTEX_PORT>/api/analyzer/File_Info_1_0/run 
     -F 'attachment=@file.png;type=image/png'
 ```
 
-This returns the details of the created analysis job
+This returns the details of the created analysis job.
 
 **Output**
 
@@ -115,8 +114,8 @@ Returns a JSON object representing the started analysis job.
 | ------------ | ------------- | ------------- |
 | id  | String  | The job id |
 | analyzerId  | String| The analyzer's id |
-| status  | String  | The job's status. one of `Success`, `InProgress`, `Failure` |
-| date  | Number  | A timestamp, the job's start date |
+| status  | String  | The job's status: `Success`, `InProgress` or `Failure` |
+| date  | Number  | A timestamp which represents the job's start date |
 | artifact  | Object  | The observable details |
 
 *Example*
