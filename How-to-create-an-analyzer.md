@@ -1,0 +1,1 @@
+This is a placeholder for the upcoming documentation that will show you how to create an analyzer. In the meantime, please do not hesitate to look at the [existing analyzers](https://github.com/CERT-BDF/Cortex-analyzers) to learn how they work and ask questions on our [user forum](https://groups.google.com/a/thehive-project.org/forum/#!topic/users).
