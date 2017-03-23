@@ -1,22 +1,22 @@
-This API returns the list of all the analyzers available for a given datatype. 
+This API call returns the list of all the analyzers that can act upon a given datatype (IP address, hash, domain...). 
 
 **URL** 
 ```
 GET /api/analyzer/type/<DATATYPE>
 ```
 
-where `DATATYPE`is a valid observable datatype: ip, url, domain etc....
+where `DATATYPE` is a valid observable datatype: ip, url, domain, and so on.
 
 **Output**
 
-Returns a JSON array representing a list of analyzers. Each analyzer includes the following attributes
+Returns a JSON array representing a list of all the analyzers that can act upon that specific datatype. Each entry includes the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
 | id  | String  | The analyzer's identifier  |
 | name  | String| The analyzer's name  |
 | version  | String  | The analyzer's version  |
-| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can analyze  |
+| dataTypeList  | String[]  | An array of the observable datatypes that the analyzer can act upon  |
 
 *Example*
 
