@@ -1,23 +1,22 @@
-This API returns the details of a given job, identified by its ID.
-It doesn't include the job's report, which can be fetched using the [following API](Get-job-report-API).
+This API call returns the details of a given job, identified by its ID. It doesn't include the job's report, which can be fetched using the [Get job report API](Get-job-report-API).
 
 **URL** 
 ```
 GET /api/job/<JOB_ID>
 ```
 
-`JOB_ID` should be a valid job `id`.
+`JOB_ID` must be a valid job `id`.
 
 **Output**
 
-Returns a JSON object representing a job, with the following attributes
+Returns a JSON object representing a job with the following attributes:
 
 | Attribute  | Type | Description |
 | ------------ | ------------- | ------------- |
-| id  | String  | The job id |
+| id  | String  | The job's id |
 | analyzerId  | String| The analyzer's id |
-| status  | String  | The job's status. one of `Success`, `InProgress`, `Failure` |
-| date  | Number  | A timestamp, the job's start date |
+| status  | String  | The job's status: `Success`, `InProgress` or `Failure` |
+| date  | Number  | A timestamp which represents the job's start date |
 | artifact  | Object  | The observable details |
 
 *Example*
