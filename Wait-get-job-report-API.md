@@ -14,7 +14,7 @@ GET /api/job/<JOB_ID>/waitreport?atMost=<DURATION>
 - 10minutes
 - 2hours
 
-If `atMost`query parameter is not specified, it default to *Infinite*
+If `atMost`query parameter is not specified, it defaults to *Infinite* (which can be a very, very long time considering the age of the Universe).
 
 **Output**
 
