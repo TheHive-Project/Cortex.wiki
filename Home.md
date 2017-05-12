@@ -1,15 +1,1 @@
-Cortex is an analysis engine.
-
-## Hardware pre-requisites
-Cortex uses Java VM. We recommend using a virtual machine with 8vCPU, 8 GB of RAM and 10 GB of disk. You can also use a physical machine with similar specifications.
-
-## Installation Guides
-
-### Using binaries
-Please follow the steps outlined in the [Installation guide](Installation-guide) for Ubuntu 16.04 LTS.
-
-### Building from sources
-If you'd rather build TheHive from the sources, a [step-by-step guide](Build-guide) is available.
-
-### Deploy using [Ansible](https://www.ansible.com/)
-If you want to deploy Cortex using [Ansible](https://www.ansible.com/), you can refer to the [following repository](https://github.com/drewstinnett/ansible-cortex) contributed by [@drewstinnett](https://github.com/drewstinnett)
+Documentation has been moved to [here](https://github.com/CERT-BDF/Cortex/blob/master/docs/README.md)
