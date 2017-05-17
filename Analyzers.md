@@ -1,1 +1,1 @@
-Documentation has been moved to [here](https://github.com/CERT-BDF/Cortex/blob/master/docs/installation/analyzers.md)
+Documentation has been moved [here](https://github.com/CERT-BDF/CortexDocs/blob/master/installation/analyzers.md)

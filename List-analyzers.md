@@ -1,1 +1,1 @@
-Documentation has been moved to [here](https://github.com/CERT-BDF/Cortex/blob/master/docs/api/list-analyzers.md)
+Documentation has been moved [here](https://github.com/CERT-BDF/CortexDocs/blob/master/api/list-analyzers.md)

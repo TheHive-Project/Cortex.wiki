@@ -1,1 +1,1 @@
-Documentation has been moved to [here](https://github.com/CERT-BDF/Cortex/blob/master/docs/how-to-create-an-analyzer.md)
+Documentation has been moved [here](https://github.com/CERT-BDF/CortexDocs/blob/master/how-to-create-an-analyzer.md)

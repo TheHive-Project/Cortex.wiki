@@ -1,1 +1,1 @@
-Documentation has been moved to [here](https://github.com/CERT-BDF/Cortex/blob/master/docs/api/get-job-report.md)
+Documentation has been moved [here](https://github.com/CERT-BDF/CortexDocs/blob/master/api/get-job-report.md)
